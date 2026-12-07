@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Apicbase is a cloud-based food & beverage back-of-house management platform for restaurants, hotels, and catering groups, covering recipes and menu engineering, ingredient libraries, inventory and stock, procurement, suppliers, and multi-outlet operations. The Apicbase REST API exposes these entities over HTTPS with OAuth 2.0 authentication, plus webhooks for integrated supplier ordering.
+Apicbase is a cloud‑based food & beverage back‑of‑house management platform for restaurants, hotels, and catering groups. It provides comprehensive tools for recipe management, menu engineering, ingredient libraries, inventory and stock control, procurement, supplier coordination, and multi‑outlet operations. The Apicbase REST API exposes these entities over HTTPS with OAuth 2.0 authentication and includes webhooks for integrated supplier ordering, enabling seamless integration into existing workflows and supporting scalable, secure data exchange across the hospitality industry.
 
 **Areas:** Food and Beverage · Restaurant · Back Of House · Inventory · Procurement · Recipes
 
@@ -97,6 +97,29 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Apicbase Agentic Access](https://apis.io/agentic-access/apicbase/apicbase-agentic-access/)
 
+#### JSON Schema (12)
+
+The data models the API reads and writes.
+
+- [Ingredient](https://apis.io/schemas/apicbase/apicbase-ingredient/)
+- [IngredientWrite](https://apis.io/schemas/apicbase/apicbase-ingredient-write/)
+- [PaginatedIngredientList](https://apis.io/schemas/apicbase/apicbase-paginated-ingredient-list/)
+- [PaginatedOutletList](https://apis.io/schemas/apicbase/apicbase-paginated-outlet-list/)
+- [PaginatedPurchaseOrderList](https://apis.io/schemas/apicbase/apicbase-paginated-purchase-order-list/)
+- [PaginatedRecipeList](https://apis.io/schemas/apicbase/apicbase-paginated-recipe-list/)
+- [PaginatedStockItemList](https://apis.io/schemas/apicbase/apicbase-paginated-stock-item-list/)
+- [PaginatedSupplierList](https://apis.io/schemas/apicbase/apicbase-paginated-supplier-list/)
+- [PurchaseOrder](https://apis.io/schemas/apicbase/apicbase-purchase-order/)
+- [PurchaseOrderWrite](https://apis.io/schemas/apicbase/apicbase-purchase-order-write/)
+- [Recipe](https://apis.io/schemas/apicbase/apicbase-recipe/)
+- [RecipeWrite](https://apis.io/schemas/apicbase/apicbase-recipe-write/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Apicbase Context](https://apis.io/jsonld/apicbase/apicbase-context/)
+
 #### Collections (7)
 
 Postman and Open Collection request collections.
@@ -108,6 +131,12 @@ Postman and Open Collection request collections.
 - [Apicbase Ingredients Recipes API](https://apis.io/collections/apicbase/open-apicbase-recipes-api/)
 - [Apicbase Ingredients Stock API](https://apis.io/collections/apicbase/open-apicbase-stock-api/)
 - [Apicbase Ingredients Suppliers API](https://apis.io/collections/apicbase/open-apicbase-suppliers-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Apicbase API Rules](https://apis.io/rules/apicbase/apicbase-rules/)
 
 #### Security (2)
 
@@ -144,8 +173,10 @@ What the API costs to run, by operation.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.apicbase.com)
+- [Website](https://app.apicbase.com)
 - [Documentation](https://developers.apicbase.com/docs/welcome)
+- [Getting started](https://developers.apicbase.com/docs/quick-start-tutorial)
+- [API reference](https://developers.apicbase.com/docs/openapi-specification.md)
 - [Blog](https://get.apicbase.com/blog/)
 - [GitHub](https://github.com/APICBASE)
 
