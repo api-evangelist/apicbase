@@ -72,7 +72,7 @@ Apicbase is a cloud‑based food & beverage back‑of‑house management platfor
 
 Everything profiled for Apicbase is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/apicbase/](https://apis.io/providers/apicbase/)** — or go straight to one of the APIs or properties below.
 
-### APIs (6)
+### APIs (23)
 
 - [Apicbase Ingredients API](https://apis.io/apis/apicbase/apicbase-ingredients-api/) — Ingredient library entities.
 - [Apicbase Outlets API](https://apis.io/apis/apicbase/apicbase-outlets-api/) — Outlets (locations / accounts).
@@ -80,6 +80,23 @@ Everything profiled for Apicbase is published on APIs.io rather than in this rep
 - [Apicbase Recipes API](https://apis.io/apis/apicbase/apicbase-recipes-api/) — Recipes and menu engineering entities.
 - [Apicbase Stock API](https://apis.io/apis/apicbase/apicbase-stock-api/) — Stock items and inventory.
 - [Apicbase Suppliers API](https://apis.io/apis/apicbase/apicbase-suppliers-api/) — Suppliers and their packages.
+- [Apicbase Accounts API](https://apis.io/apis/apicbase/apicbase-accounts-api/) — The Accounts API from Apicbase — 10 operation(s) for accounts.
+- [Apicbase Analytics API](https://apis.io/apis/apicbase/apicbase-analytics-api/) — The Analytics API from Apicbase — 7 operation(s) for analytics.
+- [Apicbase Audit Logs API](https://apis.io/apis/apicbase/apicbase-audit-logs-api/) — The Audit Logs API from Apicbase — 1 operation(s) for audit logs.
+- [Apicbase Bom API](https://apis.io/apis/apicbase/apicbase-bom-api/) — The Bom API from Apicbase — 3 operation(s) for bom.
+- [Apicbase Compliance API](https://apis.io/apis/apicbase/apicbase-compliance-api/) — The Compliance API from Apicbase — 13 operation(s) for compliance.
+- [Apicbase Demand Forecasting API](https://apis.io/apis/apicbase/apicbase-demand-forecasting-api/) — The Demand Forecasting API from Apicbase — 1 operation(s) for demand forecasting.
+- [Apicbase Integrations API](https://apis.io/apis/apicbase/apicbase-integrations-api/) — The Integrations API from Apicbase — 10 operation(s) for integrations.
+- [Apicbase Inventory API](https://apis.io/apis/apicbase/apicbase-inventory-api/) — The Inventory API from Apicbase — 50 operation(s) for inventory.
+- [Apicbase Invoices API](https://apis.io/apis/apicbase/apicbase-invoices-api/) — The Invoices API from Apicbase — 11 operation(s) for invoices.
+- [Apicbase Library Settings API](https://apis.io/apis/apicbase/apicbase-library-settings-api/) — The Library Settings API from Apicbase — 2 operation(s) for library settings.
+- [Apicbase Management Figures API](https://apis.io/apis/apicbase/apicbase-management-figures-api/) — The Management Figures API from Apicbase — 3 operation(s) for management figures.
+- [Apicbase Media API](https://apis.io/apis/apicbase/apicbase-media-api/) — The Media API from Apicbase — 2 operation(s) for media.
+- [Apicbase Menu Planning API](https://apis.io/apis/apicbase/apicbase-menu-planning-api/) — The Menu Planning API from Apicbase — 6 operation(s) for menu planning.
+- [Apicbase Production Plan API](https://apis.io/apis/apicbase/apicbase-production-plan-api/) — The Production Plan API from Apicbase — 19 operation(s) for production plan.
+- [Apicbase Products API](https://apis.io/apis/apicbase/apicbase-products-api/) — The Products API from Apicbase — 24 operation(s) for products.
+- [Apicbase Sales API](https://apis.io/apis/apicbase/apicbase-sales-api/) — The Sales API from Apicbase — 4 operation(s) for sales.
+- [Apicbase Search API](https://apis.io/apis/apicbase/apicbase-search-api/) — The Search API from Apicbase — 1 operation(s) for search.
 
 ### Published properties
 
